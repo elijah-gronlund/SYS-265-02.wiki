@@ -5,3 +5,15 @@ Static web pages are files that contain HTML
 
 HTML - **H**yper **T**ext **M**arkup **L**anguage
  
+
+YAML - **Y**et **A**nother **M**arkup **L**naguage
+
+---
+
+- HTML is the most basic building block of the webpage it describes defines the content of a webpage 
+
+- "Hypertext" refers to links that connect webpages to one another, either within a single website or between websites
+- "Markup" means to annotate text images, and other content for display in a web browser
+- HTML markup includes special "elements" such as <head>, <title>, <body>. etc
+
+
