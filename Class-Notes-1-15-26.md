@@ -16,4 +16,10 @@ YAML - **Y**et **A**nother **M**arkup **L**naguage
 - "Markup" means to annotate text images, and other content for display in a web browser
 - HTML markup includes special "elements" such as <head>, <title>, <body>. etc
 
-
+-HTML is comprised of "elements" and "tags"
+     - begins with <html> ends with </html>
+- elements(tags) are nested one inside another:
+- Tags have attributes
+- HTMl describes structures using two main parts 
+- * <head>, <body>
+ 
