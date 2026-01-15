@@ -20,6 +20,7 @@ YAML - **Y**et **A**nother **M**arkup **L**naguage
      - begins with <html> ends with </html>
 - elements(tags) are nested one inside another:
 - Tags have attributes
+- '<img src="logo.jpg" alt="logo"/>'
 - HTMl describes structures using two main parts 
  ``'<head>', '<body>'``
  
