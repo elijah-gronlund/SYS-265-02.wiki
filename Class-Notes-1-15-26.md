@@ -21,5 +21,5 @@ YAML - **Y**et **A**nother **M**arkup **L**naguage
 - elements(tags) are nested one inside another:
 - Tags have attributes
 - HTMl describes structures using two main parts 
-- '<head>', '<body>'
+ ~'<head>', '<body>'
  
