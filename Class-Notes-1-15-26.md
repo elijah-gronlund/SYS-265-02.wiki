@@ -24,5 +24,16 @@ YAML - **Y**et **A**nother **M**arkup **L**naguage
 - HTMl describes structures using two main parts 
  ``'<head>', '<body>'``
  
+## Using Vi / Vim
+
+---
+
+- Unix based text editor 
+- two modes, look at bottom left to see your mode:
+* INSERT: type 'i' and you can edit file, using arrow keys to navigate.
+* COMMAND: Hit ESC key and then ":" to enter commands 
+1. w -> writes(saves) file
+2. wq -> writes(saves) and quits file
+3. q! -> quits without saving
 
 
