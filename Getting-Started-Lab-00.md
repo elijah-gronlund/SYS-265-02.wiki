@@ -6,3 +6,7 @@ First step is to configure my Firewall
 ---
 
 ## Firewall
+
+---
+
+* I made sure to add network drivers 
