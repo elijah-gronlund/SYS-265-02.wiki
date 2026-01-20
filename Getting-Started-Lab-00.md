@@ -7,7 +7,7 @@ First step is to configure my Firewall
 
 ## Firewall
 
----
+
 
 * I made sure to add network drivers 
 * I Set net0 to WAN and net1 to LAN 
@@ -39,7 +39,7 @@ First step is to configure my Firewall
 
 - Then you are all set for AD. 
 
--- 
+---
 
 ## Management 
 
@@ -54,7 +54,12 @@ First step is to configure my Firewall
 - Also using DNS manager make sure to add a reverse lookup zone, and A record and PTR records for fw01, ad01, and mgmt01. 
 - Then domain join WKS01, and make sure to create the associated records for it.
 
---
+---
+
+## Troubleshooting
+- I had a Kerberos issue where I could not add my AD to my management VM to manage it. I looked at the error code and found out it was one where credentials where invalid, So I switched to my domain administrator and it worked.
+- I when doing the Traceroute command, was not getting DNS resolution, I went and looked back and found out it was because I forgot about the loopback address, So i just changed that DNS address and I was able to resolve the traceroute.
+
 
 <img width="918" height="516" alt="image" src="https://github.com/user-attachments/assets/ddff965f-4100-4cf6-a483-269b97de8a07" />
 
