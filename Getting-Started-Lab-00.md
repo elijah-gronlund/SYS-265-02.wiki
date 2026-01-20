@@ -44,5 +44,9 @@ First step is to configure my Firewall
 ## Management 
 
 * More difficult simply because I have not configured one of these before but overall not hard, First is to set up network information 
-* First set the IP address to `10.0.5.10`, default gateway is `10.0.5.2` our firewall, DNS server is the IP of ours which is `10.0.5.5`
+* First set the IP address to `10.0.5.10`, default gateway is `10.0.5.2` our firewall, DNS server is the IP of ours which is `10.0.5.5` make sure to set the hostname as well to `mgmt01-elijah` 
+- Once all those steps have been completed then we can finally domain join out MGMT
+- Once its rebooted then we have to make sure to log into a Domain admin account not a local one
+- then make sure to install the following features 
+<img width="545" height="413" alt="image" src="https://github.com/user-attachments/assets/f5eb956f-45f3-40ef-a82e-e84dea309471" />
 
