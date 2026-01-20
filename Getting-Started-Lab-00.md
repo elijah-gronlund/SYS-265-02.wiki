@@ -34,4 +34,5 @@ First step is to configure my Firewall
 * Then we have to install AD, do this via powershell
 - Use the commands for proper instalation 
 `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+
 `Install-ADDSForest -DomainName elijah.local`
