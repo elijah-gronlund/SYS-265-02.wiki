@@ -14,23 +14,23 @@ First step is to configure my Firewall
 * Then I went through the steps to getting FW01 functioning 
 - First I set up which interface was set to WAN and which was set to LAN
 - Second I assigned each interface
-- Then I assign each interface an IP I assign 10.0.17.105 to the WAN interface, and 10.0.5.2 to the LAN interface and set the upstream gateway 10.0.17.2
+- Then I assign each interface an IP I assign `10.0.17.105` to the WAN interface, and `10.0.5.2` to the LAN interface and set the upstream gateway `10.0.17.2`
 
 ---
 ## Workstation 
 
 * After firewall is almost done being configured we have to set up workstation to access pfsense to finish set up
 * First create a new account via add a user in settings and promote them to an administrator(skip all the Microsoft junk asking for emails) 
-* Then go to control panel> Network and internet > Network and sharing -> Change adapter settings -> Ethernet -> Properties -> IPv4 and set the new IP to 10.0.5.100, default gateway to 10.0.5.2 and DNS to 8.8.8.8 for now.
+* Then go to control panel> Network and internet > Network and sharing -> Change adapter settings -> Ethernet -> Properties -> IPv4 and set the new IP to `10.0.5.100`, default gateway to `10.0.5.2` and DNS to `8.8.8.8` for now.
 - Then go to https://10.0.5.2 and login with the associated credentials to pfsense 
-- Once here follow the prompts and change the following, hostname:fw01-yourfirstname, Domain: yourfirsname.local, primary DNS server 8.8.8.8, and make sure to uncheck block RFC1918 Private Networks. 
-- Then test and ping 10.0.5.2 and google.com 
+- Once here follow the prompts and change the following, hostname:fw01-yourfirstname, Domain: yourfirsname.local, primary DNS server `8.8.8.8`, and make sure to uncheck block RFC1918 Private Networks. 
+- Then test and ping `10.0.5.2` and google.com 
 
 ---
 
 ## Active directory 
 
-* This one is pretty straight forward, first set ip address to 10.0.5.5 netmask ton 255.255.255.0 gateway to 10.0.5.2 and DNS to 10.0.5.2 also change the computer name and ensure manual windows update is selected.
+* This one is pretty straight forward, first set ip address to `10.0.5.5` netmask ton `255.255.255.0` gateway to `10.0.5.2` and DNS to `10.0.5.2` also change the computer name and ensure manual windows update is selected.
 * Then we have to install AD, do this via powershell
 - Use the commands for proper instalation 
 
@@ -38,3 +38,10 @@ First step is to configure my Firewall
 `Install-ADDSForest -DomainName elijah.local`
 
 - Then you are all set for AD. 
+
+-- 
+
+## Management 
+
+* More difficult simply because I have not configured one of these before but overall not hard, First is to set up network information 
+* First set the IP address to `10.0.5.10`, default gateway is `10.0.5.2` our firewall
