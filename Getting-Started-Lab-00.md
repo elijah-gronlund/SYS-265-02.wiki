@@ -49,4 +49,12 @@ First step is to configure my Firewall
 - Once its rebooted then we have to make sure to log into a Domain admin account not a local one
 - then make sure to install the following features 
 <img width="545" height="413" alt="image" src="https://github.com/user-attachments/assets/f5eb956f-45f3-40ef-a82e-e84dea309471" />
+- Then add ad01 via server manager on mgmt01 
+- After it is joined make sure to add a new domain user (first.lastname) and a domain admin account (first.lastname-adm)
+- Also using DNS manager make sure to add a reverse lookup zone, and A record and PTR records for fw01, ad01, and mgmt01. 
+- Then domain join WKS01, and make sure to create the associated records for it.
+
+--
+
+## That's all Folks!
 
