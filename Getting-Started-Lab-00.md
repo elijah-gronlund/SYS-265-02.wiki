@@ -44,4 +44,5 @@ First step is to configure my Firewall
 ## Management 
 
 * More difficult simply because I have not configured one of these before but overall not hard, First is to set up network information 
-* First set the IP address to `10.0.5.10`, default gateway is `10.0.5.2` our firewall
+* First set the IP address to `10.0.5.10`, default gateway is `10.0.5.2` our firewall, DNS server is the IP of ours which is `10.0.5.5`
+
