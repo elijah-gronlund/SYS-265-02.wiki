@@ -33,6 +33,7 @@ First step is to configure my Firewall
 * This one is pretty straight forward, first set ip address to 10.0.5.5 netmask ton 255.255.255.0 gateway to 10.0.5.2 and DNS to 10.0.5.2 also change the computer name and ensure manual windows update is selected.
 * Then we have to install AD, do this via powershell
 - Use the commands for proper instalation 
+
 `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 
 `Install-ADDSForest -DomainName elijah.local`
