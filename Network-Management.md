@@ -12,3 +12,16 @@
 
 ---
 ### Configuring nmon
+
+- first thing we need to do with out knew box is config it, new user, new pass, new configs, and disable ssh as root
+- `sudo useradd -m YourFirstName && sudo passwd YourFirstName`
+- `sudo usermod -aG wheel YourFirstName`
+- `sudo passwd root`
+- `sudo hostnamectl set-hostname YourLastNameVM`
+- `sudo nmcli con mod ens18 ipv4.addresses 10.0.5.200/24'
+- 'sudo nmcli con mod ens18 ipv4.gateway 10.0.5.2'
+- 'sudo nmcli con mod ens18 ipv4.dns "10.0.5.5"'
+- 'sudo nmcli con mod ens18 ipv4.dns-search "jacob.local"'
+- 'sudo nmcli con mod ens18 ipv4.method manual'
+- 'sudo nmcli con mod ens18 connection.autoconnect yes'
+- 'sudo nmcli con down ens18 && sudo nmcli con up ens18'
