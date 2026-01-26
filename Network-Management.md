@@ -25,3 +25,5 @@
 - `sudo nmcli con mod ens18 ipv4.method manual`
 - `sudo nmcli con mod ens18 connection.autoconnect yes`
 - `sudo nmcli con down ens18 && sudo nmcli con up ens18`
+
+- Once that was completed I then went to my mgmt VM and created an A record as well as associated pointer
