@@ -27,3 +27,9 @@
 - `sudo nmcli con down ens18 && sudo nmcli con up ens18`
 
 - Once that was completed I then went to my mgmt VM and created an A record as well as associated pointer
+- This will allow me to ssh into my new VM 
+
+
+<img width="988" height="764" alt="image" src="https://github.com/user-attachments/assets/4d6af73a-90c2-4f90-b634-a0ae94a73be3" />
+
+- Once that has been completed start an SSH session from Powershell into out nmon01 box
