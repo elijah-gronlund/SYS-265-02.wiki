@@ -41,6 +41,12 @@ Started 12:55 am 1/27/26
 - add ad01-elijah to server manager 
 - Once ad01 is added create, A records, adn PTR records, as well as a reverse look up zone
 - ptr records should include (ad01-elijah:ip10.0.5.5)(mgmt01-elijah:ip10.0.5.10)(fw01-elijah:ip10.0.5.2
+---
+### Join Workstation 
+- Change wks dns to 10.0.5.5 and join it to the domain then check records
+- Looks awesome sauce
+
+### SNAPSHOT TIME 
 
 
 
