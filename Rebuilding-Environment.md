@@ -30,3 +30,17 @@ Started 12:55 am 1/27/26
 - install dns via the following commands 
 - `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 - `Install-ADDSForest -DomainName elijah.local`
+---
+### Management
+- Change admin pass upon log in when prompted
+- Then use sconfig to change network settings ip 10.0.5.10, subnet /24 default gateway 10.0.5.2, dns 10.0.5.5
+- change hostname to mgmt01-elijah 
+- Once above is done join the domain via administrator credentials 
+- Then install the following roles and features shown i lab documentation.
+- Create two new users one domain user and one domain adm via users and computers 
+- add ad01-elijah to server manager 
+- Once ad01 is added create, A records, adn PTR records, as well as a reverse look up zone
+- ptr records should include (ad01-elijah:ip10.0.5.5)(mgmt01-elijah:ip10.0.5.10)(fw01-elijah:ip10.0.5.2
+
+
+
