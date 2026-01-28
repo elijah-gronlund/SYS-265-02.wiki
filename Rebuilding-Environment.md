@@ -1,0 +1,22 @@
+### Hardware 
+- First step was adding every single network driver and setting them to e1000
+- Then booting up the firewall and assigning the interfaces 
+
+### Firewall 
+- Simple stuff assigned wan ip 10.0.17.105
+- set upstream gateway 10.0.17.2
+- set lan ip address 10.0.5.2
+- allow ssh via option 14 on interface
+- then tested ping to google.com and got resolution 
+---
+### Workstation
+-Frist thing I did was set up my network to get connectivity 
+- Set ip to 10.0.5.100, gateway 10.0.5.2 subnet 255.255.255.0, dns 10.0.5.2
+- then went to pfsense site http/10.0.5.2
+- configured pf sense changed hostname of FW to fw01-elijah
+- set domain to elijah.local
+- set upstream gateway to 10.0.17.2
+- uncheck block RFC1918 private networks
+- then go to DNS resolver and change outgoing interface from all to WAN
+- Create new user on wks elijah, set password and hostname wks01-elijah
+- restarted wks after that 
