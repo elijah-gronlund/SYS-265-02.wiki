@@ -19,3 +19,5 @@
 - ipconfig /release
 - ipconfig /renew 
 - ipconfig /all 
+
+### SNAPSHOT TIME 
