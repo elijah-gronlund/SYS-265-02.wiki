@@ -1,3 +1,4 @@
+Started 12:55 am 1/27/26
 ### Hardware 
 - First step was adding every single network driver and setting them to e1000
 - Then booting up the firewall and assigning the interfaces 
@@ -20,3 +21,12 @@
 - then go to DNS resolver and change outgoing interface from all to WAN
 - Create new user on wks elijah, set password and hostname wks01-elijah
 - restarted wks after that 
+
+---
+### Ad01 server core
+- change password on login
+- Set network adapter settings ip 10.0.5.2 subnet 255.255.255.0, default gateway 10.0.5.2, dns 10.0.5.2
+- chang computer hostname ad01-elijah and restart, then invoke powershell
+- install dns via the following commands 
+- `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+- `Install-ADDSForest -DomainName elijah.local`
