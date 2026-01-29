@@ -39,3 +39,10 @@
 - now we are gonna use `truncat -s 0` to clear the file 
 - `sudo truncate -s 0 /etc/snmp/snmpd.conf`
 - Now we have to edit the file, `sudo vi /etc/snmp/snmpd.conf
+- PLug in the following configs 
+<img width="541" height="140" alt="image" src="https://github.com/user-attachments/assets/68f07e3a-e7dd-494b-89cc-8a2165ccb768" />
+---
+- Now we have to enable snmp 
+- `sudo systemctl enable snmpd --now`
+- `sudo firewall-cmd --permanent --add-port=161/udp`
+- `sudo firewall-cmd --reload`
