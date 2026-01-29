@@ -46,6 +46,8 @@
 
 
 - Now we have to enable snmp 
-- `sudo systemctl enable snmpd --now`
+- `sudo systemctl enable snmpd && sudo systemctl start snmpd`
+- `sudo systemctl status snmpd`
 - `sudo firewall-cmd --permanent --add-port=161/udp`
 - `sudo firewall-cmd --reload`
+
