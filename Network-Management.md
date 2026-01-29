@@ -29,4 +29,13 @@
 - Once that has been completed start an SSH session from Powershell into out nmon01 box
 - use dnf to install some snmp utils 
 - `sudo dnf install net-snmp-utils'
-- 
+- check that it works via `snmpwalk -Os -c SYS265 -v2c fw01-elijah system`
+- as well as `nslookup 10.0.5.2` (will have to install via `sudo dnf install dnsutils`)
+-Then switch to web01 
+
+### Web01 
+- `sudo dnf install net-snmp utils-net-snmp`
+- use the following command to make a copy of the config file `sudo cp /etc/snmp/snmpd.conf /etc/snmp/snmpd.conf.backup`
+- now we are gonna use `truncat -s 0` to clear the file 
+- `sudo truncate -s 0 /etc/snmp/snmpd.conf`
+- Now we have to edit the file, `sudo vi /etc/snmp/snmpd.conf
