@@ -74,4 +74,18 @@
 
 - add SYS265 as an accepted community name 
 - and nmon01-elijah as an accepted host ( I accidentally put ad here)
-- 
+
+
+### Web01
+
+- now we are back on web and we are going to install tcpdumb as well start a capture
+- this way we will be able to capture some information and place it in a file as ascii text 
+- `sudo dnf install tcpdump`
+- Once that is installed then we are gonna start a tcpdump on port 161
+- `sudo tcpdump -i ens18 port 161 -c10 -AAA`
+
+- Then Switch to **nmon** once that capture is started run the following command
+- `snmpwalk -Os -c SYS265 -v2c Web01-elijah system`
+
+- Then if you check back on your web console you should have some traffic from the snmpwalk
+
