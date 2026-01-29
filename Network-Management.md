@@ -51,3 +51,20 @@
 - `sudo firewall-cmd --permanent --add-port=161/udp`
 - `sudo firewall-cmd --reload`
 
+---
+
+### AD01
+- on Mgmt1 go to add roles and features 
+- under features targeting your ad install snmp services 
+- once that is installed restart AD 
+
+### mgmt01 
+- Same as the previous go to roles and features 
+- under features and under, remote server administration tools, and and Feature administration tools, install snmp tools 
+- The restart the server
+
+###
+- Now we have to find a way to start a remote powershell session with out AD in order to edit a firewall rule blocking ssh
+- on mgmt1 start a powershell session, and enter the following command 
+- `Enter-PSSession -ComputerName ad01-savannah -Credential savannah\administrator`
+- `Set-NetFirewallRule -DisplayGroup "Remote Event Log Management -Enabled True`
