@@ -63,8 +63,15 @@
 - under features and under, remote server administration tools, and and Feature administration tools, install snmp tools 
 - The restart the server
 
-###
+### Firewal rules 
 - Now we have to find a way to start a remote powershell session with out AD in order to edit a firewall rule blocking ssh
 - on mgmt1 start a powershell session, and enter the following command 
 - `Enter-PSSession -ComputerName ad01-savannah -Credential savannah\administrator`
-- `Set-NetFirewallRule -DisplayGroup "Remote Event Log Management -Enabled True`
+- `Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True`
+- Once is done we should be able to start computer management on ad01
+
+<img width="1003" height="721" alt="Screenshot 2026-01-29 123723" src="https://github.com/user-attachments/assets/f08ebade-50e6-475b-812f-c4f9fa0aa828" />
+
+- add SYS265 as an accepted community name 
+- and nmon01-elijah as an accepted host ( I accidentally put ad here)
+- 
