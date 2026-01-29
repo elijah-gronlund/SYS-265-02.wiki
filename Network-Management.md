@@ -1,3 +1,7 @@
+
+<img width="630" height="626" alt="Screenshot 2024-12-09 030405" src="https://github.com/user-attachments/assets/ddc6fddf-5d13-4225-9633-0b85a3cdabcc" />
+
+
 ### FW01 pfsense SNMP service.
 
 ---
@@ -88,4 +92,10 @@
 - `snmpwalk -Os -c SYS265 -v2c Web01-elijah system`
 
 - Then if you check back on your web console you should have some traffic from the snmpwalk
+
+
+<img width="931" height="511" alt="image" src="https://github.com/user-attachments/assets/2e8ed02d-2a42-40a0-a989-2f97dc2c0626" />
+
+---
+
 
