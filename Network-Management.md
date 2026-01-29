@@ -18,14 +18,8 @@
 - `sudo usermod -aG wheel YourFirstName`
 - `sudo passwd root`
 - `sudo hostnamectl set-hostname YourLastNameVM`
-- `sudo nmcli con mod ens18 ipv4.addresses 10.0.5.11/24`
-- `sudo nmcli con mod ens18 ipv4.gateway 10.0.5.2`
-- `sudo nmcli con mod ens18 ipv4.dns "10.0.5.5"`
-- `sudo nmcli con mod ens18 ipv4.dns-search "elijah.local"`
-- `sudo nmcli con mod ens18 ipv4.method manual`
-- `sudo nmcli con mod ens18 connection.autoconnect yes`
-- `sudo nmcli con down ens18 && sudo nmcli con up ens18`
-
+- Use sudo nmtui to set the following network configs 
+- ipv4.addresses 10.0.5.11/24, gateway 10.0.5.2, dns "10.0.5.5", domain search "elijah.local"
 - Once that was completed I then went to my mgmt VM and created an A record as well as associated pointer
 - This will allow me to ssh into my new VM 
 
@@ -33,3 +27,6 @@
 <img width="988" height="764" alt="image" src="https://github.com/user-attachments/assets/4d6af73a-90c2-4f90-b634-a0ae94a73be3" />
 
 - Once that has been completed start an SSH session from Powershell into out nmon01 box
+- use dnf to install some snmp utils 
+- `sudo dnf install net-snmp-utils'
+- 
