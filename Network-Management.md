@@ -18,7 +18,7 @@
 - `sudo usermod -aG wheel YourFirstName`
 - `sudo passwd root`
 - `sudo hostnamectl set-hostname YourLastNameVM`
-- `sudo nmcli con mod ens18 ipv4.addresses 10.0.5.200/24`
+- `sudo nmcli con mod ens18 ipv4.addresses 10.0.5.11/24`
 - `sudo nmcli con mod ens18 ipv4.gateway 10.0.5.2`
 - `sudo nmcli con mod ens18 ipv4.dns "10.0.5.5"`
 - `sudo nmcli con mod ens18 ipv4.dns-search "elijah.local"`
