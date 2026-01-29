@@ -40,7 +40,7 @@
 - `sudo truncate -s 0 /etc/snmp/snmpd.conf`
 - Now we have to edit the file, `sudo vi /etc/snmp/snmpd.conf
 - PLug in the following configs 
-<img width="541" height="140" alt="image" src="https://github.com/user-attachments/assets/68f07e3a-e7dd-494b-89cc-8a2165ccb768" />
+<img width="531" height="109" alt="image" src="https://github.com/user-attachments/assets/17ef8392-720e-4c19-9940-ac0f54146543" />
 
 ---
 
