@@ -98,7 +98,16 @@
 
 ---
 
-TCPdump
+### TCPdump
 - This is capable of capturing and displaying as well as often decoding different kinds of protocols across the network. using tcpdump you are able to filter different packets using different syntaxs in order to better troubleshoot or monitor the network.
-- One cool thing I read it does is that it stores what ir finds in a binary format 
+- One cool thing I read it does is that it stores what ir finds in a binary format so you cannot open it in a text editor and read it 
+-  https://www.redhat.com/en/blog/introduction-using-tcpdump-linux-command-line
+
+### SNMPwalk
+- This stands for simple network management Protocol, it was made for easy connections between a multitude of deices on a network. 
+- It works by transmitting messages from a SNMP Manager in this case my Mgmt server, to a SNMP remote device, such as my ad, or web
+- https://www.solarwinds.com/resources/it-glossary/snmp-walk 
+
+### DNF install 
+- One thing that I learned recently but did really know prior, is that DNF has replaced yum, and is the more up to date service. So from now on I am going to use that instead of yum since it is more up to date
 
