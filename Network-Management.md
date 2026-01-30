@@ -100,4 +100,5 @@
 
 TCPdump
 - This is capable of capturing and displaying as well as often decoding different kinds of protocols across the network. using tcpdump you are able to filter different packets using different syntaxs in order to better troubleshoot or monitor the network.
+- One cool thing I read it does is that it stores what ir finds in a binary format 
 
