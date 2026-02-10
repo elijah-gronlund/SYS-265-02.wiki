@@ -1,4 +1,8 @@
+
 ### The Goal of this lab is to configure my docker01 VM and understand a little bit about docker.
+
+<img width="630" height="626" alt="Screenshot 2024-12-09 030405" src="https://github.com/user-attachments/assets/25c4afcc-0de7-4d7e-a6cb-c574db536d60" />
+
 ---
 
 ## Networking 
@@ -79,6 +83,14 @@
 - `cd /DockerizedWordPress`
 - `vi docker-compose.yaml`
 - <img width="554" height="507" alt="{28BA724A-CFDD-4479-999A-E1F8D98E7A5A}" src="https://github.com/user-attachments/assets/c6e06fbe-d3d1-48c9-ab97-e6a942206ff9" />
+- docker compose up -d
+- docker ps 
+- Should be up on mgmt 
+<img width="1099" height="377" alt="image" src="https://github.com/user-attachments/assets/93f4fbd1-16e2-4cdb-9f26-6bc851ecb4ea" />
+
+---
+<img width="654" height="904" alt="Screenshot 2026-01-29 230814" src="https://github.com/user-attachments/assets/0d26f922-77b8-438c-ae6e-51a752e9289e" />
+
 
 
  
