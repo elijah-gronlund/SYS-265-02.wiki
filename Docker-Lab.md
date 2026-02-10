@@ -21,3 +21,5 @@
 - `add docker01-elijah to ipv4 section`
 - Change the preserve_hostname to true and add your hostname 
 - `sudo vi /etc/cloud/cloud.cfg`
+- <img width="485" height="45" alt="{7827A6C0-E9C5-4B87-850B-F3189EEA2891}" src="https://github.com/user-attachments/assets/d5549840-359a-4db2-bed0-b2e88d53e2b6" />
+
