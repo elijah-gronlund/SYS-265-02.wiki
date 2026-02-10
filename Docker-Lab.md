@@ -46,4 +46,6 @@
 ### Add DNS records on mgmt01
 - mgm01 -> Server Manager -> ad01-elijah-> DNS manager -> Forward Lookup Zones -> elijah.local -> New Host (A or AAAA)
 - <img width="557" height="485" alt="image" src="https://github.com/user-attachments/assets/240e5d43-aef8-48bb-a6bd-6b317ee47b03" />
-
+---
+### Install Docker 
+```
