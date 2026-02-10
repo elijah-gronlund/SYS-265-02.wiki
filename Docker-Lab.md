@@ -2,9 +2,16 @@
 ---
 
 ## Networking 
-docker01-elijah ip: 10.0.5.12/24
-default gateway ip: 10.0.5.2
-DNS Server ip: 10.0.5.5
+- Check on network adapter
+- docker01-elijah ip: 10.0.5.12/24
+- default gateway ip: 10.0.5.2
+- DNS Server ip: 10.0.5.5
 ---
 ### Networking & Setup 
 - Net plan Guide; https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-04-bionic-beaver-linux
+- `sudo vi /etc/netplan/00-installer-config.yaml`
+- <img width="430" height="229" alt="{19079DC0-6A6A-4634-86FC-35CE8AA6DA37}" src="https://github.com/user-attachments/assets/508f9289-b2c6-4f50-bafc-052769b7ce0b" />
+- `sudo netplan try`
+- This can test to see if it works
+- `ifconfig(install using sudo install net-tools)`
+- Hostname can be changed via `hostnamectl set-hostname docker01-elijah`
