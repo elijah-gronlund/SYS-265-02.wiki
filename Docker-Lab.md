@@ -28,3 +28,4 @@
 - `groups elijah`
 - Disbale root SSH quick 
 - `sudo vi /etc/sshd_config
+- <img width="145" height="73" alt="{85C122A4-9836-4CE1-BADC-60CA1AA3F21C}" src="https://github.com/user-attachments/assets/615e25b0-e86d-4f50-bd90-fd7dbc25ea73" />
