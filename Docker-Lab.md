@@ -1,0 +1,1 @@
+I know this isnt done joe, but it will be trust. If I just had a minute or more of time, My wordpress page was also being stupid.
