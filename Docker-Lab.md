@@ -85,6 +85,16 @@
 - <img width="554" height="507" alt="{28BA724A-CFDD-4479-999A-E1F8D98E7A5A}" src="https://github.com/user-attachments/assets/c6e06fbe-d3d1-48c9-ab97-e6a942206ff9" />
 - docker compose up -d
 - docker ps 
+---
+### Open them ports MF
+```
+- sudo ufw enable 
+- sudo ufw allow 32768
+- sudo ufw allow OpenSSH
+- sudo ufw reload 
+- sudo ufw status
+```
+---
 - Should be up on mgmt 
 <img width="1099" height="377" alt="image" src="https://github.com/user-attachments/assets/93f4fbd1-16e2-4cdb-9f26-6bc851ecb4ea" />
 
