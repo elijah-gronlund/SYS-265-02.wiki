@@ -15,3 +15,9 @@
 - This can test to see if it works
 - `ifconfig(install using sudo install net-tools)`
 - Hostname can be changed via `hostnamectl set-hostname docker01-elijah`
+---
+### Domain Join 
+- `sudo vi /etc/hosts`
+- `add docker01-elijah to ipv4 section`
+- Change the preserve_hostname to true and add your hostname 
+- `sudo vi /etc/cloud/cloud.cfg`
