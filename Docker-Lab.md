@@ -48,4 +48,34 @@
 - <img width="557" height="485" alt="image" src="https://github.com/user-attachments/assets/240e5d43-aef8-48bb-a6bd-6b317ee47b03" />
 ---
 ### Install Docker 
+``` 
+- sudo apt install apt-transport-https ca-certificates curl software-properties-common
+- curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+- sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable
+- apt-cache policy docker-ce
+- sudo apt install docker-ce
+- sudo systemctl status docker
+- sudo usermod -aG docker elijah
+- su - elijah
+- groups
+- docker version
 ```
+---
+### Docker Compose 
+```
+- sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docler-compose
+- sudo chmod +x /usr/local/bin/docker-compose
+- docker-compose --version
+```
+> test using a hello message to make sure it works 
+- `docker run --rm archlinux:latest /bin/echo "HELLO SYS265 FROM ELIJAH THE GOOB OF GOOBERNETIES"`
+- `docker run` this will be run from a new container
+
+---
+### Wordpress
+---
+
+- `mkdir DockerizedWordPress`
+- `cd /DockerizedWordPress`
+- `nano docker-compose.yaml`
+ 
