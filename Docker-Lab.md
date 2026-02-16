@@ -39,7 +39,7 @@
 ---
 ### Join the Realm!
 ---
-- `sudo apt-get udate`
+- `sudo apt-get update`
 - `sudo apt install realmd samba`
 - `sudo realm discover elijah.local
     - Install any extra or needed packages 
