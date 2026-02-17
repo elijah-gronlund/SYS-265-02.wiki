@@ -126,9 +126,9 @@ output {
 
 
 ---
-```
 ### Useful/helpful commands
 
+```
 #View logs:
 - bashdocker-compose logs -f
 
