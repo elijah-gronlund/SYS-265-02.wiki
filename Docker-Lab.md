@@ -44,7 +44,7 @@
 - `sudo realm discover elijah.local
     - Install any extra or needed packages 
     - <img width="586" height="366" alt="image" src="https://github.com/user-attachments/assets/a469364f-2a6d-4ce3-9898-55bcecbadb49" />
-- `sudo realm join elijah.local -u -elijah-dom`(I believe that is the admin account)
+- `sudo realm join elijah.local (might have to specify user)
 - `realm list` (Double check we are in)
 --- 
 ### Add DNS records on mgmt01
