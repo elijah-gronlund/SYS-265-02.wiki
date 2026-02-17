@@ -174,7 +174,142 @@ curl http://localhost:9200/_cluster/health?pretty
 - or http://IP_ADDRESS:5601
 ---
 Part 2 Kibana Setup & Configuration 
+---
+### Step 1 Verify Elasticsearch 
+1. Click the menu -> **Management** -> **Stack Management **
+2. Click **Index Management**
+3. You should see system indices (.kibana*, .apm*, etc.) all showing green health status
+4. Yellow status is normal on single-node setups
 
+### Step 2 Create a Data View for Logstash Data 
+Filebeat will ship logs(part3) to `logstash-*` indices:
+1. Go to **Management → Stack Management → Data Views**
+2. Click **"Create data view"**
+3. Configure:
+    - Name: Logstash
+    - Index pattern: logstash-*
+    - Timestamp field: @timestamp
+4. Click "Save data view to Kibana"
+
+### Step 3 Explore data 
+1. Click menu → Analytics → Discover
+2. Select logstash-* from the data view dropdown
+3. Set the time range to Last 1 hour (top right)
+4. You should see log entries flowing in
+---
+## Part 3 installing & config Filebeat
+---
+- MUST BE INSTALLED ON ALL MACHINES YOU WANT TO MONITOR
+
+### Step 1 Install Filebeat 
+``` 
+# Add Elastic GPG key
+wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+
+# Add Elastic repository
+echo "deb https://artifacts.elastic.co/packages/8.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-8.x.list
+
+# Update and install
+sudo apt update
+sudo apt install filebeat -y
+```
+### Step 2 Config Filebeat
+
+- `Sudo vi /etc/filebeat/filebeat.yml`
+- Comment out entire contents and put this at the bottom 
+```
+filebeat.config.modules:
+  path: ${path.config}/modules.d/*.yml
+  reload.enabled: false
+
+filebeat.inputs:
+- type: log
+  enabled: true
+  paths:
+    - /var/log/syslog
+    - /var/log/auth.log
+    - /var/log/*.log
+  fields:
+    source_type: ubuntu_system
+    host_ip: 10.0.5.12
+
+output.logstash:
+  hosts: ["10.0.5.12:5044"]
+```
+### Step 3 Load ingest pipelines into elastic 
+- Filebeat outputs into logstach not directly elasticsearch, these must be done seperatly 
+```
+# Load ingest pipelines
+sudo filebeat setup --pipelines --modules system \
+  -E 'output.logstash.enabled=false' \
+  -E 'output.elasticsearch.enabled=true' \
+  -E 'output.elasticsearch.hosts=["YOUR_ELK_SERVER_IP:9200"]'
+
+# Load index templates
+sudo filebeat setup --index-management \
+  -E 'output.logstash.enabled=false' \
+  -E 'output.elasticsearch.enabled=true' \
+  -E 'output.elasticsearch.hosts=["YOUR_ELK_SERVER_IP:9200"]'
+
+# Load dashboards
+sudo filebeat setup --dashboards \
+  -E 'output.logstash.enabled=false' \
+  -E 'output.elasticsearch.enabled=true' \
+  -E 'output.elasticsearch.hosts=["YOUR_ELK_SERVER_IP:9200"]'
+```
+### Step 4 Set file permission and access
+```
+# Fix log file permissions
+sudo chmod 644 /var/log/syslog
+sudo chmod 644 /var/log/auth.log
+
+# Add filebeat to adm group for log access
+sudo usermod -aG adm filebeat
+
+# Clear the Filebeat registry to force re-reading of all files
+sudo systemctl stop filebeat
+sudo rm -rf /var/lib/filebeat/*
+```
+### Step 5 enable system module 
+```
+sudo filebeat modules enable system
+
+# Verify it's enabled
+sudo filebeat modules list
+```
+### step 6 Test Configuration 
+```
+sudo filebeat test config
+sudo filebeat test output
+```
+### Step 7 Start Filebeat 
+```
+sudo systemctl enable filebeat
+sudo systemctl start filebeat
+
+# Verify it's running
+sudo systemctl status filebeat
+
+# Watch logs for confirmation
+sudo journalctl -u filebeat -f | grep -E "harvester|published|events|error"
+```
+### Step 8 verify data in Elasticsearch 
+```
+# Check indices exist
+curl http://YOUR_ELK_SERVER_IP:9200/_cat/indices?v
+
+# Should show logstash-YYYY.MM.DD with document count > 0
+```
+--- 
+## Part 4 Setting up Alerts in Kibana
+
+### Step 1 Configure Encryption keys NEEDED FOR ALERTING 
+- "Additional setup required means you still have not configured encryption keys yet. In order to use alerting you must have them set in `docker-compose.yml` there need to be three keys (See part 1 step3,4)
+```
+cd ~/elk-stack
+sudo docker-compose restart kibana
+```
+### Step 2 Create failed login alert 
 
 ---
 ### Useful/helpful commands
