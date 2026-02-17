@@ -399,3 +399,40 @@ curl http://YOUR_ELK_SERVER_IP:9200/_cat/indices?v
 sudo systemctl status filebeat
 sudo journalctl -u filebeat -f
 ```
+---
+###Troubleshooting 
+
+- Filebeat not sending data 
+```
+# Check Filebeat is running
+sudo systemctl status filebeat
+
+# Check for errors
+sudo journalctl -u filebeat -n 30 --no-pager
+
+# Verify correct port (must be 5044, NOT 5601)
+grep "hosts:" /etc/filebeat/filebeat.yml
+
+# Test connection to Logstash
+nc -zv YOUR_ELK_SERVER_IP 5044
+
+# Reset registry if harvester shows 0 files
+sudo systemctl stop filebeat
+sudo rm -rf /var/lib/filebeat/*
+sudo systemctl start filebeat
+```
+### no data in Kibana
+```
+# Check which indices have data
+curl http://YOUR_ELK_SERVER_IP:9200/_cat/indices?v
+
+# Data goes to logstash-* NOT filebeat-*
+# Make sure your Data View uses: logstash-*
+```
+### Permission denied 
+```
+sudo chmod 644 /var/log/syslog
+sudo chmod 644 /var/log/auth.log
+sudo usermod -aG adm filebeat
+sudo systemctl restart filebeat
+```
