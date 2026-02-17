@@ -101,9 +101,43 @@ output {
 }
 ```
 
+### Start up the ELK stack `docker-compose up -d`
 ---
+### Check Installation and status
+
+---
+```
+# This commands checks elaticsearch
+- curl http://localhost:9200
+
+# Check Kibana (wait a minute for it to start)
+- curl http://localhost:5601
+
+```
+
 
 ### Accessing Kibana/elastic
 
 - Navigate to http://localhost:5601 
 - or http://IP_ADDRESS:5601
+
+---
+
+
+
+---
+```
+### Useful/helpful commands
+
+#View logs:
+- bashdocker-compose logs -f
+
+#Stop the stack:
+- bashdocker-compose down
+
+#Stop and remove volumes:
+- bashdocker-compose down -v
+
+#Restart services:
+- bashdocker-compose restart
+```
