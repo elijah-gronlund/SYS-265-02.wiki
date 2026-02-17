@@ -10,6 +10,7 @@ This is dedicated to my docker project on an Elk stack with elasticsearch, logst
 - `echo "vm.max_map_count=262144" | sudo tee -a /etc/sysctl.conf`
 
 ---
+### Compose File 
 
 - Now we ave to make our directory for the compose and create the compose
 - `mkdir elk`
@@ -68,3 +69,41 @@ networks:
 volumes:
   elasticsearch_data:
 ```
+---
+### Logstash Configs 
+- We need two new directories and two new files
+```
+mkdir -p logstash/pipeline
+mkdir -p logstash/config
+
+sudo vi logstash/config/logstash.yml
+```
+- This file will contain the following 
+```
+http.host: "0.0.0.0"
+xpack.monitoring.elasticsearch.hosts: ["http://elasticsearch:9200"]
+```
+- The second file is as follows 
+- `sudo vi logstash/pipeline/logstash.conf`
+```
+input {
+  beats {
+    port => 5044
+  }
+}
+
+output {
+  elasticsearch {
+    hosts => ["http://elasticsearch:9200"]
+    index => "logstash-%{+YYYY.MM.dd}"
+  }
+  stdout { codec => rubydebug }
+}
+```
+
+---
+
+### Accessing Kibana/elastic
+
+- Navigate to http://localhost:5601 
+- or http://IP_ADDRESS:5601
