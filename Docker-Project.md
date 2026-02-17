@@ -311,19 +311,91 @@ sudo docker-compose restart kibana
 ```
 ### Step 2 Create failed login alert 
 
+1. Go to Management → Stack Management → Rules
+2. Click "Create rule"
+3. Select Elasticsearch query → Metric threshold or Elasticsearch query
+4. Configure conditions:
+    - When: Document count
+    - IS ABOVE: 5 → Alert (red)
+    - IS ABOVE: 2 → Warning (yellow)
+    - FOR THE LAST: 5 minutes
+5. Add query:
+```
+{
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "match": {
+            "event.action": "ssh_login"
+          }
+        },
+        {
+          "match": {
+            "event.outcome": "failure"
+          }
+        }
+      ]
+    }
+  }
+}
+```
+6. Add Action -> Select Index: 
+    - Index: `alert-failed-logins`
+    - Document to index:
+```
+{
+  "rule_name": "{{rule.name}}",
+  "alert_time": "{{date}}",
+  "failed_login_count": "{{context.hits}}",
+  "threshold_exceeded": true,
+  "message": "Detected {{context.hits}} failed login attempts in the last 5 minutes"
+}
+```
+7. Click Save
+### Step 3 test Alerts
+```
+# Generate failed SSH login attempts (run 6+ times)
+ssh wronguser@localhost
+
+# After triggering, check for alert documents
+curl http://YOUR_ELK_SERVER_IP:9200/alert-failed-logins/_search?pretty
+```
 ---
 ### Useful/helpful commands
 
 ```
-#View logs:
-- bashdocker-compose logs -f
+# View all container logs
+docker-compose logs -f
 
-#Stop the stack:
-- bashdocker-compose down
+# View specific service logs
+docker-compose logs -f elasticsearch
+docker-compose logs -f logstash
+docker-compose logs -f kibana
 
-#Stop and remove volumes:
-- bashdocker-compose down -v
+# Stop the stack
+docker-compose down
 
-#Restart services:
-- bashdocker-compose restart
+# Stop and remove all data volumes
+docker-compose down -v
+
+# Restart all services
+docker-compose restart
+
+# Check running containers
+docker ps
+
+# Check memory usage
+free -h
+docker stats --no-stream
+
+# Check Elasticsearch health
+curl http://YOUR_ELK_SERVER_IP:9200/_cluster/health?pretty
+
+# List all indices
+curl http://YOUR_ELK_SERVER_IP:9200/_cat/indices?v
+
+# Check Filebeat status
+sudo systemctl status filebeat
+sudo journalctl -u filebeat -f
 ```
