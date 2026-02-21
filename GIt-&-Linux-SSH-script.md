@@ -18,6 +18,11 @@ Set the remote origin, github does not use passwords for push/pull
 
 - `git remote set-url origin https://`elijah-gronlund`:`(Github_Token)`@github.com/elijah-gronlund/SYS-265-02`
 
-Once this is set if you are missing files you can use `git checkout .` to replace any missing files.
+Once this is set if you are missing files you can use `git checkout .` this will disregard all local changes and revert all directories and files to the state they are at on the repository.
+
+`git pull` will fetch and download all content from a remote repo and update the current one to match the remote ones content.
+
+
+
 
 
