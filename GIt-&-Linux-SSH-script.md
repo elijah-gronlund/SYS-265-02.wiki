@@ -109,3 +109,4 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 
 <img width="778" height="577" alt="image" src="https://github.com/user-attachments/assets/3bb7fb9d-905f-49b4-926b-694bd5336e99" />
 
+
