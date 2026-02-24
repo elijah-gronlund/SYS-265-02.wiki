@@ -69,7 +69,40 @@ sudo chmod +x centos7/secure-ssh.sh
 - `sudo git commit -m "added secure-ssh-sh`
 - `sudo git push`
 
+### Step 1 RSA Keypair 
 
+- no private key in repo or you fail
+```
+ssh-keygen -t rsa -C "sys265"
 
+sudo cp ~/.ssh/id_rsa.pub .
+```
+- then git push commit blah blah blah
 
+### Step 2 Hardening script 
+
+```
+cd SYS-265-02
+
+git pull
+```
+This is what the secure script I made contained at least the manual commands, they create a user that can only login via RSA private key.
+
+This is on the docker VM
+```
+sudo useradd -m -d /home/sys265 -s /bin/bash sys265
+
+sudo mkdir /home/sys265/.ssh
+
+sudo cp SYS265/linux/public-keys/id_rsa.pub /home/sys265/.ssh/authorized_keys
+
+(The one above wasn't working so I got rid of SYS265 - and then it worked)
+
+sudo chmod 700 /home/sys265/.ssh
+
+sudo chmod 600 /home/sys265/.ssh/authorized_keys
+
+sudo chown -R sys265:sys265 /home/sys265/.ssh
+
+```
 
