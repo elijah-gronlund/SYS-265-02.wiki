@@ -107,6 +107,6 @@ sudo chown -R sys265:sys265 /home/sys265/.ssh
 ```
 - This is the new script that I have made that encompasses the commands above 
 
-<img width="778" height="577" alt="image" src="https://github.com/user-attachments/assets/3bb7fb9d-905f-49b4-926b-694bd5336e99" />
+<img width="779" height="581" alt="image" src="https://github.com/user-attachments/assets/e9f5be9e-33c5-4354-a24e-9f20b2e2c7da" />
 
 
