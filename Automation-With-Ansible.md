@@ -1,6 +1,45 @@
-## Overview 
+# Overview 
 
 In this lab I will be using ansible to create some automated processes in order to streamline productivity as well as efficiency 
 
 ---
+## Part 1 Configuration 
+---
+
+### Step 1 Controller 
+---
+Controller is an Ubuntu server so similar to same setup as ubuntu docker was. We also have to do similar things to set it up as we did with ubuntu 
+- Ip Addr- 10.0.5.90/24
+- Gateway: 10.0.5.2
+- DNS Server: 10.0.5.5 
+- Domain: elijah.local
+- Create a named sudo user elijah, & another sudo user named ‘deployer’
+- Add it to the DNS server
+
+In order to configure network do the following 
+
+```
+cd /etc/neplan
+
+sudo vi 00-installer-config.yaml
+```
+<img width="371" height="249" alt="image" src="https://github.com/user-attachments/assets/af540338-4cab-44e4-b3af-5f68c9528af7" />
+
+**To make sure that the configs work and no syntax errors**
+
+`sudo netplan apply`
+
+- Then we have to change hostname
+`sudo vi /etc/hostname`
+
+<img width="132" height="46" alt="image" src="https://github.com/user-attachments/assets/cd0e7019-abc5-42c9-b3f6-749e5681c53b" />
+
+- Now adding a new sudo user 
+```
+sudo adduser elijah
+
+sudo usermod -aG adm elijah
+
+id elijah
+```
 
