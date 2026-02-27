@@ -100,4 +100,25 @@ sudo service ssh start
 <img width="477" height="29" alt="image" src="https://github.com/user-attachments/assets/c987bf37-6167-40dd-adb8-2b8fe6113370" />
 <img width="655" height="27" alt="image" src="https://github.com/user-attachments/assets/54b8a6ae-8220-4623-8ff9-e7807cbaea72" />
 
+---
+### Step 2 Ansible 1 - centos7
+---
+Now we have to set up our first ansible which I believe is a centos7 first thing we need to do is set it up with basic configs just like we did with ansible controller
+
+- Ip Addr- 10.0.5.91/24
+- Gateway: 10.0.5.2
+- DNS Server: 10.0.5.5
+- Domain: lily.local
+- Create a sudo user named ‘deployer’
+- Add it to the DNS server 
+
+`sudo nmtui`
+
+<img width="630" height="329" alt="image" src="https://github.com/user-attachments/assets/2c313790-271a-43fb-ac0d-0f75223bb126" />
+
+- Set hostname too
+
+<img width="530" height="140" alt="image" src="https://github.com/user-attachments/assets/5692d514-bc3a-4ee8-8621-b6e42d3ece01" />
+
+
 
