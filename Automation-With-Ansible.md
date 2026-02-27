@@ -43,3 +43,8 @@ sudo usermod -aG adm elijah
 id elijah
 ```
 
+<img width="743" height="83" alt="image" src="https://github.com/user-attachments/assets/6f52ad28-d618-4c3f-8617-77f333b52f46" />
+
+
+
+
