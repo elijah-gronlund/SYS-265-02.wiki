@@ -88,5 +88,6 @@ sudo service ssh start
 
 <img width="233" height="103" alt="image" src="https://github.com/user-attachments/assets/e719bded-115d-488d-bbf2-6eda8d5fd0d1" />
 
+
 <img width="524" height="37" alt="image" src="https://github.com/user-attachments/assets/3b12c9ed-db1a-4826-a89f-27c6288cbcd7" />
 
