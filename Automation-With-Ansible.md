@@ -108,7 +108,7 @@ Now we have to set up our first ansible which I believe is a centos7 first thing
 - Ip Addr- 10.0.5.91/24
 - Gateway: 10.0.5.2
 - DNS Server: 10.0.5.5
-- Domain: lily.local
+- Domain: elijah.local
 - Create a sudo user named ‘deployer’
 - Add it to the DNS server 
 
@@ -154,6 +154,16 @@ systemctl start sshd
 **Now add it to the DNS Server**
 
 <img width="437" height="198" alt="image" src="https://github.com/user-attachments/assets/841bd9d3-3641-40d5-8cc2-52f3f8720ac2" />
+
+<img width="487" height="24" alt="image" src="https://github.com/user-attachments/assets/6a296379-7303-4504-9669-943ea512791c" />
+
+<img width="603" height="25" alt="image" src="https://github.com/user-attachments/assets/259faffc-5375-41ff-9423-94885ad8a371" />
+
+---
+### Step 3 - ansible02 setup - Rocky 
+---
+
+
 
 
 
