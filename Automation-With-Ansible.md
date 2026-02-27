@@ -54,3 +54,12 @@ sudo usermod -aG adm deployer
 
 id deployer
 ```
+
+<img width="432" height="58" alt="image" src="https://github.com/user-attachments/assets/32436086-a4db-4eed-80dd-126ad28e6f86" />
+
+
+- Now add them both to sudo 
+
+`sudo usermod -aG sudo elijah/deployer`
+
+<img width="557" height="68" alt="image" src="https://github.com/user-attachments/assets/9187fc93-8865-4802-92ee-ee5ab587b244" />
