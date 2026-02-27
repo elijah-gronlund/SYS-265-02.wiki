@@ -120,5 +120,40 @@ Now we have to set up our first ansible which I believe is a centos7 first thing
 
 <img width="530" height="140" alt="image" src="https://github.com/user-attachments/assets/5692d514-bc3a-4ee8-8621-b6e42d3ece01" />
 
+**Once that is done make sure to restart the network**
+
+`sudo systemctl restart NetworkManager`
+
+**Then we can add our deployer user**
+
+```
+useradd deployer
+
+passwd deployer
+
+usermod -aG wheel deployer
+```
+<img width="409" height="101" alt="image" src="https://github.com/user-attachments/assets/3703e89a-0ccb-4f1e-807e-71250e7439ec" />
+
+**Again disable root SSH**
+```
+sudo -i
+
+vi /etc/ssh/sshd_config
+
+systemctl restart sshd
+
+systemctl start sshd
+```
+
+<img width="198" height="110" alt="image" src="https://github.com/user-attachments/assets/3745f5cb-3346-4b06-823a-4c46cf76d55e" />
+
+
+<img width="551" height="99" alt="image" src="https://github.com/user-attachments/assets/6928cffc-82d2-4084-9c91-34a6670df931" />
+
+**Now add it to the DNS Server**
+
+<img width="437" height="198" alt="image" src="https://github.com/user-attachments/assets/841bd9d3-3641-40d5-8cc2-52f3f8720ac2" />
+
 
 
