@@ -72,3 +72,6 @@ su - lily/deployer
 
 sudo vi /etc/cloud/cloud.cfg
 ```
+<img width="798" height="65" alt="image" src="https://github.com/user-attachments/assets/e5ba0515-f312-47fd-a86f-dd3faca3e4f1" />
+
+`sudo reboot`
