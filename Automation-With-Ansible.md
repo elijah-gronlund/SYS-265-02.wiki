@@ -162,7 +162,58 @@ systemctl start sshd
 ---
 ### Step 3 - ansible02 setup - Rocky 
 ---
+- Ip Addr- 10.0.5.92/24
+- Gateway: 10.0.5.2
+- DNS Server: 10.0.5.5
+- Domain: elijah.local
+- Create a sudo user named ‘deployer’
+- Add it to the DNS server
 
+`sudo nmtui`
+
+<img width="749" height="350" alt="image" src="https://github.com/user-attachments/assets/55737f29-00c4-40ed-a02c-b329b2b0783e" />
+
+
+<img width="536" height="153" alt="image" src="https://github.com/user-attachments/assets/0f603594-0f23-4cb0-9e74-f8733db3a1db" />
+
+**Restart Network**
+
+```
+systemctl restart NetworkManager
+
+systemctl status NetworkManager
+```
+
+**Adding the deployer sudo user**
+```
+useradd deployer
+
+passwd deployer
+
+usermod -aG wheel deployer
+```
+- A deployer account was already on my VM So I changed the password and added it to the wheel group.
+
+<img width="400" height="87" alt="image" src="https://github.com/user-attachments/assets/3e32efd2-5b9d-4b6f-84c3-f68ae848d636" />
+
+**Disabling root SSH**
+```
+sudo -i
+
+vi /etc/ssh/sshd_config
+
+systemctl restart sshd
+
+systemctl start sshd
+```
+
+<img width="192" height="101" alt="image" src="https://github.com/user-attachments/assets/f642e9e3-3304-4706-862f-3da95adcc65f" />
+
+<img width="596" height="66" alt="image" sr
+
+<img width="596" height="66" alt="image" src="https://github.com/user-attachments/assets/41667403-75f0-4fe4-bcc4-fed4b83b7402" />
+
+**Now add to DNS**
 
 
 
