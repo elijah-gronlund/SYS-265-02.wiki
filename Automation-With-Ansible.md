@@ -215,6 +215,11 @@ systemctl start sshd
 
 **Now add to DNS**
 
+<img width="375" height="190" alt="image" src="https://github.com/user-attachments/assets/746512f6-e6da-406f-b7b3-475aaec43dde" />
 
+<img width="485" height="29" alt="image" src="https://github.com/user-attachments/assets/283d1693-c10b-4e6e-815f-ee78c9270b7e" />
+
+
+<img width="604" height="29" alt="image" src="https://github.com/user-attachments/assets/e14b2836-80fa-4866-9abb-714262d5871b" />
 
 
