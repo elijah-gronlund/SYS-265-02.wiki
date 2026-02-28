@@ -315,4 +315,7 @@ Then we can navigate to ansible02-elijah
 
 <img width="1036" height="734" alt="{406630A0-8E43-4136-9657-8C6CC647B86C}" src="https://github.com/user-attachments/assets/1446fb46-06b2-4e58-b808-f5695d3270ba" />
 
+### Step 4 New role implementing on asnible1
+
+We have to create a new yml file called 
 
