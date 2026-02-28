@@ -209,8 +209,6 @@ systemctl start sshd
 
 <img width="192" height="101" alt="image" src="https://github.com/user-attachments/assets/f642e9e3-3304-4706-862f-3da95adcc65f" />
 
-<img width="596" height="66" alt="image" sr
-
 <img width="596" height="66" alt="image" src="https://github.com/user-attachments/assets/41667403-75f0-4fe4-bcc4-fed4b83b7402" />
 
 **Now add to DNS**
@@ -222,4 +220,18 @@ systemctl start sshd
 
 <img width="604" height="29" alt="image" src="https://github.com/user-attachments/assets/e14b2836-80fa-4866-9abb-714262d5871b" />
 
+---
 
+### Step 4 Installing Ansible 
+```
+sudo su - deployer 
+
+sudo -i 
+
+sudo apt install ansible sshpass python3-paramkio 
+---
+`ansible --version`
+
+- To make sure it was installed 
+
+<img width="874" height="240" alt="{F79CBFC2-B86F-4786-B5AE-FAB5D9DD683C}" src="https://github.com/user-attachments/assets/b92901ab-3d58-4479-8f64-f509a3d95e1b" />
