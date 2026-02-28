@@ -282,6 +282,37 @@ ssh deployer@ansible02-elijah
 <img width="439" height="73" alt="{3A1B66BA-461F-4571-86AC-542EE2D3FF6E}" src="https://github.com/user-attachments/assets/4945bb0d-b5a8-4099-96e6-ebbe45ec5bdc" />
 
 - TA DAH
+---
+### Step 3 ansible galaxy 
+Install ansible galaxy 
+```
+Still in ansible directory
 
+ansible-galaxy install semuadmin.webmin -p roles/ 
+
+vi roles/webmin
+```
+
+<img width="494" height="382" alt="{5CB4D6A3-4220-4A01-BE5B-9E342784FACC}" src="https://github.com/user-attachments/assets/df0517f2-d213-40f7-97cb-e997fe621384" />
+
+
+Once that file is made run it 
+
+`ansible-playbook -i inventory.txt roles/webmin.yml`
+
+
+<img width="1238" height="653" alt="{8F19E1ED-0E53-44AB-B71F-5809FE260F90}" src="https://github.com/user-attachments/assets/c92140c6-9d9a-4499-b02c-d0bfaf3dc3a5" />
+
+
+Once that successfully runs we are gonna want to ssh into ansible 2 and set 10000 as an open port on tcp and reload the firewall
+
+```
+sudo firewall-cmd --add-port=10000/tcp --permanent
+sudo firewall-cmd --reload
+```
+Then we can navigate to ansible02-elijah 
+
+
+<img width="1036" height="734" alt="{406630A0-8E43-4136-9657-8C6CC647B86C}" src="https://github.com/user-attachments/assets/1446fb46-06b2-4e58-b808-f5695d3270ba" />
 
 
