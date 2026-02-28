@@ -247,7 +247,8 @@ cd /etc/sudoers.d
 
 vi sys265
 ```
-<img width="379" height="51" alt="{33A14971-CDA1-42E0-95D7-25DB57380EF5}" src="https://github.com/user-attachments/assets/5432ee8b-38fb-418b-87fc-96cca39fea91" />
+<img width="439" height="73" alt="{3A1B66BA-461F-4571-86AC-542EE2D3FF6E}" src="https://github.com/user-attachments/assets/6a6be6b1-6b5f-4dbf-a522-1ca51b80b92e" />
+
 
 - Now after that is made on all three boxes we need to make a public and private key on controller with a passphrase
 
@@ -257,11 +258,30 @@ vi sys265
 
 Now we have to transfer the Pub key onto our ansible boxes using `ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname`
 
+<img width="943" height="194" alt="{BDD6CE27-83F1-48DE-BD2E-8BF4EAA985EA}" src="https://github.com/user-attachments/assets/3c09f613-2d65-44a7-bf95-63d32bc51384" />
+ 
+and 
 
+<img width="933" height="192" alt="{9332B604-299A-4506-B286-E8BCCE4D2045}" src="https://github.com/user-attachments/assets/7ae3972b-c4d9-45a5-ad72-8b22dd68f36c" />
 
+---
 
+The following commands enable ssh-agent, ssh-agent can decrypt our private key so that we can have password less log in, we only will have to enter our passphrase. We are also going to extend the time needed to reenter credentials
 
+```
+cd
 
+eval $(ssh-agent)
+
+ssh-add -t 14400
+
+ssh deployer@ansible02-elijah
+
+```
+
+<img width="439" height="73" alt="{3A1B66BA-461F-4571-86AC-542EE2D3FF6E}" src="https://github.com/user-attachments/assets/4945bb0d-b5a8-4099-96e6-ebbe45ec5bdc" />
+
+- TA DAH
 
 
 
