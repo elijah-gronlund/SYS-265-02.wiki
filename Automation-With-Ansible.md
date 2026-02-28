@@ -222,16 +222,46 @@ systemctl start sshd
 
 ---
 
-### Step 4 Installing Ansible 
+## Part 2 Installing Ansible 
+
+### step 1 Installing Ansible 
 ```
 sudo su - deployer 
 
 sudo -i 
 
 sudo apt install ansible sshpass python3-paramkio 
----
+```
+
 `ansible --version`
 
 - To make sure it was installed 
 
 <img width="874" height="240" alt="{F79CBFC2-B86F-4786-B5AE-FAB5D9DD683C}" src="https://github.com/user-attachments/assets/b92901ab-3d58-4479-8f64-f509a3d95e1b" />
+
+### step 2 Creating requirements of password less login 
+
+**Create /etc/sudoers.d/sys265 on all linux systems**
+```
+cd /etc/sudoers.d
+
+vi sys265
+```
+<img width="379" height="51" alt="{33A14971-CDA1-42E0-95D7-25DB57380EF5}" src="https://github.com/user-attachments/assets/5432ee8b-38fb-418b-87fc-96cca39fea91" />
+
+- Now after that is made on all three boxes we need to make a public and private key on controller with a passphrase
+
+`ssh-keygen -t rsa -C "sys265"`
+
+<img width="540" height="407" alt="{5F1D5BE1-97D5-4652-810B-77FBA1587D99}" src="https://github.com/user-attachments/assets/5217920a-2022-4163-b12f-1c2011d81a07" />
+
+Now we have to transfer the Pub key onto our ansible boxes using `ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname`
+
+
+
+
+
+
+
+
+
