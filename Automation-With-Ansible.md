@@ -334,6 +334,12 @@ sudo firewall-cmd --query-port=80/tcp
 
 <img width="790" height="180" alt="image" src="https://github.com/user-attachments/assets/8ced6332-0b5a-4c7d-a5a5-a76d371774bc" />
 
+**MAKE SURE TO DO IT ON THE RIGHT BOX ANSIBLE 1 NOT 2
+
+<img width="385" height="105" alt="image" src="https://github.com/user-attachments/assets/0ac44039-1b1c-4f00-a0fb-c6b828252521" />
+
+
+
 - Once that is done we are going back to controller and we are gonna create a new yml file for out website.
 
 ```
