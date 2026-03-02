@@ -283,8 +283,9 @@ ssh deployer@ansible02-elijah
 
 - TA DAH
 ---
-### Step 3 ansible galaxy 
-Install ansible galaxy 
+## Part 3 ansible galaxy 
+
+### Step 1 Install ansible galaxy 
 ```
 Still in ansible directory
 
@@ -315,7 +316,7 @@ Then we can navigate to ansible02-elijah
 
 <img width="1036" height="734" alt="{406630A0-8E43-4136-9657-8C6CC647B86C}" src="https://github.com/user-attachments/assets/1446fb46-06b2-4e58-b808-f5695d3270ba" />
 
-### Step 4 New role implementing on asnible1
+### Step 2 New role implementing on asnible1
 
 We have to create a new instance on ansible 1, First thing we are gonna need to do is remove ansible02 from our yml file, 
 
@@ -352,5 +353,19 @@ vi apache.yml
 ```
 
 <img width="629" height="183" alt="image" src="https://github.com/user-attachments/assets/bcaee832-919c-4b69-ba44-1598e07da3db" />
+
+- Now we can run th playbook 
+
+```
+cd ..
+
+ansible-playbook -i inventory.txt roles/apache.yml
+```
+
+Our Apache page can be viewed at "http://ansible01-elijah.elijah.local"
+
+## Part 4
+
+### Step 1 
 
 
