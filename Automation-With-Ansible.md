@@ -392,3 +392,12 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 
 `ssh elijah-dom@elijah.local@mgmt01-elijah`
 
+### Step 2 Ansible and windows 
+
+- Edit the inventory file to appear as below 
+
+<img width="577" height="215" alt="image" src="https://github.com/user-attachments/assets/8ed53142-e2ad-47f5-b76d-76d47df86178" />
+
+
+
+
