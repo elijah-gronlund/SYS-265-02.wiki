@@ -366,6 +366,7 @@ Our Apache page can be viewed at "http://ansible01-elijah.elijah.local"
 
 ## Part 4
 
-### Step 1 
+### Step 1 Windows Automation
 
+First we need to prepare our windows box.
 
