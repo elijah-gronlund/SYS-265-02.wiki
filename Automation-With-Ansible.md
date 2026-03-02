@@ -370,3 +370,20 @@ Our Apache page can be viewed at "http://ansible01-elijah.elijah.local"
 
 First we need to prepare our windows box.
 
+- First we need to install and start openssh on mgmt 
+
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+
+Start-Service sshd
+
+Set-Service -Name sshd -StartupType 'Automatic'
+```
+
+- Then set the PowerShell to default ssh shell
+
+```
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
