@@ -317,5 +317,34 @@ Then we can navigate to ansible02-elijah
 
 ### Step 4 New role implementing on asnible1
 
-We have to create a new yml file called 
+We have to create a new instance on ansible 1, First thing we are gonna need to do is remove ansible02 from our yml file, 
+
+<img width="651" height="124" alt="image" src="https://github.com/user-attachments/assets/998c8f5c-be01-4d2f-8584-cc4d8a3e51b9" />
+
+
+Once that is done we are gonna ssh into deployer and add a new port 
+
+```
+sudo firewall-cmd --permanent --add-port=80/tcp
+
+sudo firewall-cmd --reload
+
+sudo firewall-cmd --query-port=80/tcp
+```
+
+<img width="790" height="180" alt="image" src="https://github.com/user-attachments/assets/8ced6332-0b5a-4c7d-a5a5-a76d371774bc" />
+
+- Once that is done we are going back to controller and we are gonna create a new yml file for out website.
+
+```
+cd ansible/roles
+
+ansible-galaxy role install allanroque.deploy_apache_server
+
+vi apache.yml
+
+```
+
+<img width="629" height="183" alt="image" src="https://github.com/user-attachments/assets/bcaee832-919c-4b69-ba44-1598e07da3db" />
+
 
