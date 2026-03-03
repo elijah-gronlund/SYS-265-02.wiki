@@ -429,3 +429,23 @@ Then set the execution policy to unrestricted
 - However had issues still with wks and was not able to log in over ssh I kept getting and error with the password or account being invalid,Still after looking over logs resetting passwords and etc still I have had no luck, So I will come back to this.  
 
 - I have now fixed the issue It was a problem with my yml file, I have been trying to use ssh from ansible to wks instead of winrm, 
+
+<img width="653" height="367" alt="image" src="https://github.com/user-attachments/assets/7f471398-3fea-4e9a-9e89-8e350604d032" />
+---
+
+- Now we are going to set up and install chocolatey 
+
+This is going to be our yml file 
+
+<img width="698" height="258" alt="Screenshot 2026-03-03 152400" src="https://github.com/user-attachments/assets/df80d7c7-7ea4-4a45-885b-0c96980c9048" />
+
+-Then we run the playbook 
+
+
+<img width="1425" height="454" alt="Screenshot 2026-03-03 152203" src="https://github.com/user-attachments/assets/6736e4d6-b947-4c1e-b1d8-f78970371b0d" />
+
+- Then we have to make sure that its installed on mgmt, start an ssh sesstion from controller.
+
+
+<img width="804" height="203" alt="Screenshot 2026-03-03 152605" src="https://github.com/user-attachments/assets/c4553168-24cf-4dbd-a1a2-6c57123e73b3" />
+
