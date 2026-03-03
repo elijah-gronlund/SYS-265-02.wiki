@@ -398,6 +398,24 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 
 <img width="577" height="215" alt="image" src="https://github.com/user-attachments/assets/8ed53142-e2ad-47f5-b76d-76d47df86178" />
 
+Now win ping mgmt01 :)
+
+<img width="1277" height="178" alt="Screenshot 2026-03-02 181656" src="https://github.com/user-attachments/assets/67caf913-d8dc-42ba-aa3d-5aadf4fc69a0" />
+
+### Step 3 Preparing wks
+
+- Add workstation into inventory under windows 
+- Then make sure to open port 22/tcp on wks administer PowerShell 
+
+```
+netsh advfirewall firewall add rule name="Open Port 22" dir=in action=allow protocol=TCP localport=22
+
+netsh advfirewall firewall add rule name="Open Port 22" dir=out action=allow protocol=TCP localport=22
+```
+
+Now add the following file to the ansible directory 
+
+<img width="605" height="104" alt="image" src="https://github.com/user-attachments/assets/2be9b5f4-f5de-4ed8-a003-7bc17476fb9d" />
 
 
-
+- Now install ssh service on wks
