@@ -421,3 +421,7 @@ Now add the following file to the ansible directory
 - Now install ssh service on wks same as before 
 
 <img width="898" height="251" alt="image" src="https://github.com/user-attachments/assets/d4d2ee17-af82-40ae-95c8-a9474ff09e8d" />
+
+Then set the execution policy to unrestricted 
+
+`Set-ExecutionPolicy unrestricted`
