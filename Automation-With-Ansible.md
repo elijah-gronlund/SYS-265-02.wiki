@@ -425,3 +425,5 @@ Now add the following file to the ansible directory
 Then set the execution policy to unrestricted 
 
 `Set-ExecutionPolicy unrestricted`
+
+- However had issues still with wks and was not able to log in over ssh I kept getting and error with the password or account being invalid,Still after looking over logs resetting passwords and etc still I have had no luck, So I will come back to this.  
