@@ -418,4 +418,6 @@ Now add the following file to the ansible directory
 <img width="605" height="104" alt="image" src="https://github.com/user-attachments/assets/2be9b5f4-f5de-4ed8-a003-7bc17476fb9d" />
 
 
-- Now install ssh service on wks
+- Now install ssh service on wks same as before 
+
+<img width="898" height="251" alt="image" src="https://github.com/user-attachments/assets/d4d2ee17-af82-40ae-95c8-a9474ff09e8d" />
