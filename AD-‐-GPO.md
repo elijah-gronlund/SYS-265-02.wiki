@@ -51,3 +51,10 @@ Now you should be able to access it across the network
 
 Now that GPO management Needs to be installed, go to Add Roles and Features Wizard and add it under features
 
+<img width="965" height="626" alt="image" src="https://github.com/user-attachments/assets/8a283315-8999-46e1-9060-352516b33127" />
+
+- Now that we are in GPO we are going to make a software policy in order to install putty, First under SoftWare Deplot we are gonna create a new GPO called "Deploy SW"
+
+<img width="921" height="310" alt="image" src="https://github.com/user-attachments/assets/4b1a461c-7917-4b59-bf4a-f607f97d42b4" />
+
+
