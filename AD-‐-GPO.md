@@ -25,4 +25,19 @@ Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=elijah,DC=local" -Recursive
 ```
 - Step 2 GPO
 
+- For this part of the assignment we have to create a share on our mgmt server, so we have to go on server manager and install "File Server Resource Manager" 
+
+on Server manager -> All Servers -> right click management -> Add Roles and Features 
+
+
+<img width="962" height="257" alt="image" src="https://github.com/user-attachments/assets/8ffd0fa4-bd43-4231-921d-802594f23952" />
+
+<img width="712" height="577" alt="image" src="https://github.com/user-attachments/assets/948a88f1-dc9d-4651-ad94-99bf951008b2" />
+
+Then we have to start a share from MGMT on Server Manager go to "File and Storage Services" and create a new share
+
+<img width="1183" height="409" alt="Screenshot 2026-03-04 123814" src="https://github.com/user-attachments/assets/1a02fc43-894f-4c4b-bba3-abd5d3a29647" />
+
+- Once this Share is created we are gonna copy the putty install file over onto it, this way all our machines will have access to it.
+
 
