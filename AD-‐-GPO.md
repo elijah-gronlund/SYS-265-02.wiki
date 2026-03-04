@@ -48,3 +48,6 @@ Now you should be able to access it across the network
 <img width="724" height="782" alt="image" src="https://github.com/user-attachments/assets/32e7e9d8-e38f-47c8-a78f-a2c2c62cda54" />
 
 - New Group Policy time!
+
+Now that GPO management Needs to be installed, go to Add Roles and Features Wizard and add it under features
+
