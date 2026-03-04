@@ -40,4 +40,5 @@ Then we have to start a share from MGMT on Server Manager go to "File and Storag
 
 - Once this Share is created we are gonna copy the putty install file over onto it, this way all our machines will have access to it.
 
+<img width="1340" height="702" alt="Screenshot 2026-03-04 124454" src="https://github.com/user-attachments/assets/cae0c922-4a98-480a-800d-e008fc49b86e" />
 
