@@ -58,3 +58,22 @@ Now that GPO management Needs to be installed, go to Add Roles and Features Wiza
 <img width="921" height="310" alt="image" src="https://github.com/user-attachments/assets/4b1a461c-7917-4b59-bf4a-f607f97d42b4" />
 
 
+- Now right click on Deploy SW and edit it, now click through the to Computer Configuration > Policies > Software Settings > Right click Software installation > New > Package, Then put in the path to your network share and select the PuTTY install 
+
+<img width="937" height="501" alt="image" src="https://github.com/user-attachments/assets/1cef47c2-401a-45ec-a08d-c4ccf7a98aa5" />
+
+It should look something like this now
+
+Now go onto our WKS as a normal user and run `gpupdate /force` say yes to allow the computer to restart
+---
+
+Now on event viewer I can now see the log for the install 
+
+<img width="994" height="681" alt="image" src="https://github.com/user-attachments/assets/4721b6b0-2a0d-4d18-b153-53b9a437bf17" />
+
+
+<img width="1206" height="609" alt="image" src="https://github.com/user-attachments/assets/569b19be-f4db-49b1-9251-ca718d88a351" />
+
+We can even go look on powershell to 
+
+---
