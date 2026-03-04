@@ -42,3 +42,8 @@ Then we have to start a share from MGMT on Server Manager go to "File and Storag
 
 <img width="1340" height="702" alt="Screenshot 2026-03-04 124454" src="https://github.com/user-attachments/assets/cae0c922-4a98-480a-800d-e008fc49b86e" />
 
+
+Now you should be able to access it across the network 
+
+<img width="724" height="782" alt="image" src="https://github.com/user-attachments/assets/32e7e9d8-e38f-47c8-a78f-a2c2c62cda54" />
+
