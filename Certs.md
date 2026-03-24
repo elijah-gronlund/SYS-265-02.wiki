@@ -16,7 +16,6 @@ Now that we have the CA installed and set up we need to give management CS tools
 
 server manager > all servers > mgmt01 > add roles and features > features > remote server admin tool > role admin tools > active directory certificate services tools
 
-<img width="794" height="570" alt="{D58B1844-3A75-4BBE-9E88-561FA9D06620}" src="https://github.com/user-attachments/assets/cee2c35a-6789-44b4-8770-dca570d17bb3" />
 
 
 --- 
