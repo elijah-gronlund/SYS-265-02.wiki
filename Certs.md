@@ -17,6 +17,9 @@ Now that we have the CA installed and set up we need to give management CS tools
 server manager > all servers > mgmt01 > add roles and features > features > remote server admin tool > role admin tools > active directory certificate services tools
 
 
+ado1 > certification authority > elijah-ad01-elijah-ca ? properties > certificate #0 > details > copy to file > DER encoded binary > name: ad01-elijah-cert
+
+
 
 --- 
 
