@@ -12,6 +12,9 @@ During set up make sure your enterprise admin is being used for credentials on t
 
 <img width="496" height="238" alt="{19BAE184-7F0B-4D06-8D37-3B73967DD4D9}" src="https://github.com/user-attachments/assets/6a1b1ff7-0c64-4649-87b2-afe9ca8e85ef" />
 
+Now that we have the CA installed and set up we need to give management CS tools so we can now manage out certificates. 
+
+server manager > all servers > mgmt01 > add roles and features > features > remote server admin tool > role admin tools > active directory certificate services tools
 
 
 
