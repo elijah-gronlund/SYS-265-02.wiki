@@ -6,11 +6,11 @@ In this lab I will be working on making and setting up certificates as well as i
 
 On Mgmt01 we are going to go onto our server manager -> all servers -> ad01 -> Add Roles and Features -> Server Roles -> Active Directory Certificates services -> Role CA
 
-<img width="1065" height="692" alt="{F8305B17-A913-44D4-BC65-BD4F5052B337}" src="https://github.com/user-attachments/assets/7671558d-259f-4cde-b86f-44263352f960" />
+- <img width="1065" height="692" alt="{F8305B17-A913-44D4-BC65-BD4F5052B337}" src="https://github.com/user-attachments/assets/7671558d-259f-4cde-b86f-44263352f960" />
 
 During set up make sure your enterprise admin is being used for credentials on the CA -> elijah-dom@elijah.local -> again make sure to select CA again for a role. -> Specify this is the Enterprise CA, -> and a Root CA type (Remember mgmt01 is going to be our subordinate CA) -> create a new private key -> SHA512 key length:4096 -> Leave common name as is -> Change validity to 7 years
 
-<img width="496" height="238" alt="{19BAE184-7F0B-4D06-8D37-3B73967DD4D9}" src="https://github.com/user-attachments/assets/6a1b1ff7-0c64-4649-87b2-afe9ca8e85ef" />
+- <img width="496" height="238" alt="{19BAE184-7F0B-4D06-8D37-3B73967DD4D9}" src="https://github.com/user-attachments/assets/6a1b1ff7-0c64-4649-87b2-afe9ca8e85ef" />
 
 Now that we have the CA installed and set up we need to give management CS tools so we can now manage out certificates. 
 
@@ -19,7 +19,7 @@ server manager > all servers > mgmt01 > add roles and features > features > remo
 
 ado1 > certification authority > elijah-ad01-elijah-ca ? properties > certificate #0 > details > copy to file > DER encoded binary > name: ad01-elijah-cert
 
-<img width="875" height="223" alt="image" src="https://github.com/user-attachments/assets/f2219467-93d1-438b-aa12-b218520c835e" />
+- <img width="875" height="223" alt="image" src="https://github.com/user-attachments/assets/f2219467-93d1-438b-aa12-b218520c835e" />
 
 ---
 
@@ -29,9 +29,13 @@ mgmt01 > server manager > all servers > amgmt01 > add roles and features > serve
 
 Configure Active Directory Certificate Services on the destination server > CA and CA Enrollment Web Service (do one and then the other if there's an error) > Enterprise CA > Sub CA > Create New Key > SHA512 4096 bits > leave name as is > request cert from parent CA (ad01
 
-<img width="922" height="355" alt="image" src="https://github.com/user-attachments/assets/bad59827-b6e6-4349-ac93-03f6b47f2167" />
+- <img width="922" height="355" alt="image" src="https://github.com/user-attachments/assets/bad59827-b6e6-4349-ac93-03f6b47f2167" />
 
+- <img width="668" height="371" alt="image" src="https://github.com/user-attachments/assets/625d67ad-b3cc-451a-903d-7d77368e7887" />
 
+- Once that is done then we can finish with setup wizard and configure the next role
+
+<img width="342" height="185" alt="image" src="https://github.com/user-attachments/assets/2a58aab4-82b6-4598-b4fd-19d3e0daa5d9" />
 
 
 --- 
