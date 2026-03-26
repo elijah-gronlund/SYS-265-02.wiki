@@ -19,6 +19,19 @@ server manager > all servers > mgmt01 > add roles and features > features > remo
 
 ado1 > certification authority > elijah-ad01-elijah-ca ? properties > certificate #0 > details > copy to file > DER encoded binary > name: ad01-elijah-cert
 
+<img width="875" height="223" alt="image" src="https://github.com/user-attachments/assets/f2219467-93d1-438b-aa12-b218520c835e" />
+
+---
+
+## Part 2 Installing Subordinate CA on mgmt01
+
+mgmt01 > server manager > all servers > amgmt01 > add roles and features > server roles > AD CS role (first one) > roles are CA and Certificate Enrollment Web Service > leave IIS config as is
+
+Configure Active Directory Certificate Services on the destination server > CA and CA Enrollment Web Service (do one and then the other if there's an error) > Enterprise CA > Sub CA > Create New Key > SHA512 4096 bits > leave name as is > request cert from parent CA (ad01
+
+<img width="922" height="355" alt="image" src="https://github.com/user-attachments/assets/bad59827-b6e6-4349-ac93-03f6b47f2167" />
+
+
 
 
 --- 
