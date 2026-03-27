@@ -42,3 +42,11 @@ Configure Active Directory Certificate Services on the destination server > CA a
 --- 
 ## Part 3 GPO
 
+- Creating a custom cert from a cert template
+- Navigate to rune-mgmt01-rune-ca (sub ca) > Certificate Templates > Manage > "User" Template > Duplicate Template
+- General tab > Name: Champ Lab User
+- Extensions tab > Edit > Add > Smart Card Logon
+
+- <img width="1353" height="893" alt="image" src="https://github.com/user-attachments/assets/6b10abbb-9016-42ba-ba91-dbfb5352303b" />
+
+
