@@ -35,8 +35,10 @@ Configure Active Directory Certificate Services on the destination server > CA a
 
 - Once that is done then we can finish with setup wizard and configure the next role
 
-<img width="342" height="185" alt="image" src="https://github.com/user-attachments/assets/2a58aab4-82b6-4598-b4fd-19d3e0daa5d9" />
+- <img width="342" height="185" alt="image" src="https://github.com/user-attachments/assets/2a58aab4-82b6-4598-b4fd-19d3e0daa5d9" />
 
+- <img width="816" height="458" alt="image" src="https://github.com/user-attachments/assets/23a8aaee-0763-4b02-9dba-94ba7d69eba7" />
 
 --- 
+## Part 3 GPO
 
