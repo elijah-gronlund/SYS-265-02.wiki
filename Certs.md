@@ -40,7 +40,7 @@ Configure Active Directory Certificate Services on the destination server > CA a
 - <img width="816" height="458" alt="image" src="https://github.com/user-attachments/assets/23a8aaee-0763-4b02-9dba-94ba7d69eba7" />
 
 --- 
-## Part 3 GPO
+## Part 3 Champ Lab Template 
 
 - Creating a custom cert from a cert template
 - Navigate to elijah-mgmt01-elijah-ca (sub ca) > Certificate Templates > Manage > "User" Template > Duplicate Template
@@ -53,8 +53,14 @@ Configure Active Directory Certificate Services on the destination server > CA a
 - Security tab > Authenticated users can read, enroll, and autoenroll
 - back on elijah-mgmt01-elijah-ca > Certificate Templates > New > Certificate Template to Issue > Champ Lab User
 
-<img width="494" height="695" alt="image" src="https://github.com/user-attachments/assets/b0fc9af1-2724-4dce-8cc4-98f1a55b0a2b" />
+- <img width="494" height="695" alt="image" src="https://github.com/user-attachments/assets/b0fc9af1-2724-4dce-8cc4-98f1a55b0a2b" />
 
-<img width="1087" height="709" alt="image" src="https://github.com/user-attachments/assets/c752b127-de87-42b0-9b24-7d38fc768339" />
+---
+## Group Policy for Auto Enrollment 
+
+- On Server Manager Search & Open Group Policy Management Console > Forest: elijah.local > Domains > elijah.local > Create a GPO, and Link it Here > Name: Champ Lab Users
+- Click Champ Lab Users > Edit > User Configuration > Policies > Windows Settings > Security Settings > Public Key Policies > Certificate Services Client- Auto Enrollment > Select Enabled and All Boxes
+
+- <img width="1087" height="709" alt="image" src="https://github.com/user-attachments/assets/c752b127-de87-42b0-9b24-7d38fc768339" />
 
 
