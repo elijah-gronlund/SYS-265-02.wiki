@@ -55,4 +55,6 @@ Configure Active Directory Certificate Services on the destination server > CA a
 
 <img width="494" height="695" alt="image" src="https://github.com/user-attachments/assets/b0fc9af1-2724-4dce-8cc4-98f1a55b0a2b" />
 
+<img width="1087" height="709" alt="image" src="https://github.com/user-attachments/assets/c752b127-de87-42b0-9b24-7d38fc768339" />
+
 
