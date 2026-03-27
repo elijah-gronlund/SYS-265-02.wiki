@@ -43,10 +43,16 @@ Configure Active Directory Certificate Services on the destination server > CA a
 ## Part 3 GPO
 
 - Creating a custom cert from a cert template
-- Navigate to rune-mgmt01-rune-ca (sub ca) > Certificate Templates > Manage > "User" Template > Duplicate Template
+- Navigate to elijah-mgmt01-elijah-ca (sub ca) > Certificate Templates > Manage > "User" Template > Duplicate Template
 - General tab > Name: Champ Lab User
 - Extensions tab > Edit > Add > Smart Card Logon
 
 - <img width="1353" height="893" alt="image" src="https://github.com/user-attachments/assets/6b10abbb-9016-42ba-ba91-dbfb5352303b" />
+
+- Subject Name tab > Remove "Include email name in subject name" and uncheck "email name"
+- Security tab > Authenticated users can read, enroll, and autoenroll
+- back on elijah-mgmt01-elijah-ca > Certificate Templates > New > Certificate Template to Issue > Champ Lab User
+
+<img width="494" height="695" alt="image" src="https://github.com/user-attachments/assets/b0fc9af1-2724-4dce-8cc4-98f1a55b0a2b" />
 
 
