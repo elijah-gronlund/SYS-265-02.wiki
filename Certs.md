@@ -63,4 +63,10 @@ Configure Active Directory Certificate Services on the destination server > CA a
 
 - <img width="1087" height="709" alt="image" src="https://github.com/user-attachments/assets/c752b127-de87-42b0-9b24-7d38fc768339" />
 
+- Check on wks01:
+- gpupdate /force
+- gpresult /r
+
+<img width="864" height="937" alt="image" src="https://github.com/user-attachments/assets/ba21c041-0914-45e3-be07-e6619b820a20" />
+
 
